@@ -1,0 +1,27 @@
+{
+  "slug": "urbasim",
+  "name": "UrbaSim",
+  "tag": "Jeu",
+  "tagline": "Le Monopoly de l’immobilier réel : achète de vrais terrains, construis, vends.",
+  "pitch": "Achète de vrais terrains sur la carte, construis des immeubles, vends les logements et bats trois promoteurs concurrents. Parcelles, zonage et prix viennent des données publiques.",
+  "accent": "#3f80ca",
+  "glow": "#6ea2e0",
+  "tile": "#041b3b",
+  "btn_text": "#1b1b1b",
+  "format": "window",
+  "chips": ["Web", "Bêta", "Cadastre réel"],
+  "hero_hint": "L’écran de jeu : la carte, le fil du trimestre",
+  "icon": "icon.png",
+  "links": [
+    { "kind": "web", "url": "https://urbasim.panamedev.fr/" }
+  ],
+  "legal": [],
+  "privacy_page": "jeu/public/confidentialite.html",
+  "features": [
+    { "title": "Une vraie carte, de vrais terrains", "text": "Parcelles du cadastre, bâtiments, équipements et zonage de la commune : tu joues sur les vraies rues, en vue Terrains, Hauteur, Zonage, Lieu ou Prix.", "hint": "La carte en vue Zonage" },
+    { "title": "Un verdict avant d’acheter", "text": "Clique un terrain : le jeu applique les règles d’urbanisme, propose un projet et te dit si l’opération est rentable, avec le prix de terrain à ne pas dépasser.", "hint": "Un terrain choisi, avec son verdict" },
+    { "title": "Un trimestre à gérer", "text": "À chaque trimestre : offres, appels d’offres de la commune, chantiers, aléas et alertes. Le fil du trimestre te dit quoi faire, et quand passer au suivant.", "hint": "L’onglet Trimestre" },
+    { "title": "Trois concurrents à battre", "text": "Quarante trimestres contre trois promoteurs dirigés par l’ordinateur. Le classement se joue sur le patrimoine : trésorerie, terrains et fonds propres engagés.", "hint": "L’onglet Classement" }
+  ],
+  "shots": ["01-light.jpg", "01-dark.jpg", "02-light.jpg", "02-dark.jpg", "03-light.jpg", "03-dark.jpg", "04-light.jpg", "04-dark.jpg", "05-light.jpg", "05-dark.jpg"]
+}

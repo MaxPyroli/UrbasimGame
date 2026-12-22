@@ -716,3 +716,8 @@ bien accès au nouveau dépôt.
 ### Charte Paname Dev (version 0.17.10)
 - Source : https://panamedev.fr/branding/charte-paname-dev.html. UrbaSim = **Bleu `#3f80ca`, encre `#285a93`**, objets pastel (jaune `#ffe66d`, rose `#ff9ec3`, pêche `#ffb27a`, menthe `#a8e6a1`, lavande `#cdbcff`, crème `#fff4d6`), trait épais, sans dégradé ni ombre. Icône régénérée par `scripts/make-icons.mjs` (même skyline). Interface : variables `--bg/--ink/--line/--accent` de la charte (clair et sombre), boutons en pilule, cartes à 14 px, `theme-color` et manifest en bleu, pied d'accueil « © 2026 Paname Dev · Codé par Claude · contact@panamedev.fr ».
 - Reste : page de confidentialité (« sans pub, sans pistage », services tiers nommés : tuiles OSM, IGN, Cerema), palette sobre des vues de carte à revoir avec la charte.
+
+### Charte et vitrine (version 0.17.11)
+- Lu : https://panamedev.fr/branding/ (CHARTE.md, GUIDE-APPS.md). `CLAUDE.md` à la racine renvoie vers la charte. Formule de crédit : « Codé par Claude, pensé par Paname Dev » ; « sans pub, sans pistage » seulement dans la page de confidentialité (`jeu/public/confidentialite.html`, servie aussi sur urbasim.panamedev.fr/confidentialite.html), plus dans le pied de l'accueil.
+- `showroom/` (`app.json`, `icon.png`, `shots/` : 5 vues × clair/sombre) règle la page sur panamedev.fr. Le site lit la branche indiquée dans `data/sources.json` du dépôt `showroom` (par défaut `main`) : à brancher ou fusionner. Captures refaites avec Playwright (nouvelle partie, vues Trimestre / Zonage / terrain / Classement).
+- Corrigé : le panneau Filtres restait ouvert en permanence (`.mt-pop[hidden]`).

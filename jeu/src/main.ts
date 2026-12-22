@@ -1417,7 +1417,7 @@ function showHome() {
         ${canInstall() ? '<button id="hm-install" class="big install">📲 Installer l’application</button>' : ''}
       </div>
       <div class="home-place"><div><small>Lieu de la partie</small><b>${esc(placeName)}</b></div><button id="hm-maps" type="button">Changer de lieu</button></div>
-      <div class="home-foot">Version bêta : le jeu évolue vite, les prix et règles d’urbanisme sont des ordres de grandeur. Votre partie est enregistrée dans ce navigateur.<br>Bêta ${esc(VERSION)} · build ${esc(BUILD)} · <a href="#" id="hm-version">Nouveautés</a> · <a href="#" id="hm-credits">Crédits et données</a> · <a href="#" id="hm-privacy">Confidentialité</a><br>© 2026 Paname Dev · Codé par Claude · sans pub, sans pistage · <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></div>
+      <div class="home-foot">Version bêta : le jeu évolue vite, les prix et règles d’urbanisme sont des ordres de grandeur. Votre partie est enregistrée dans ce navigateur.<br>Bêta ${esc(VERSION)} · build ${esc(BUILD)} · <a href="#" id="hm-version">Nouveautés</a> · <a href="#" id="hm-credits">Crédits et données</a> · <a href="#" id="hm-privacy">Confidentialité</a><br>© 2026 · Codé par Claude, pensé par Paname Dev · <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></div>
     </div>`;
   h.hidden = false;
   // Le ciel suit l'heure de la journée ; on le remet à jour chaque minute tant que l'accueil est visible.
@@ -3075,7 +3075,8 @@ function openCredits() {
   openModal(
     `<h2 class="mh">Crédits et données</h2>
      <div class="tuto"><ul>${district.credits.map((c) => `<li>${esc(c)}</li>`).join('')}<li>Police : Alte Haas Grotesk</li><li>${NO_TILES ? 'Voies : IGN, BD TOPO® (Licence Ouverte 2.0)' : 'Fond de carte : © contributeurs OpenStreetMap (licence ODbL)'}</li></ul>
-     <p class="muted">Urbasim est un jeu en version bêta : les prix, les coûts et les règles d’urbanisme sont des ordres de grandeur, pas une expertise.</p></div>
+     <p class="muted">Urbasim est un jeu en version bêta : les prix, les coûts et les règles d’urbanisme sont des ordres de grandeur, pas une expertise.</p>
+     <p class="muted">Version ${esc(VERSION)} · © 2026 · Codé par Claude, pensé par Paname Dev · <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a> · <a href="confidentialite.html" target="_blank" rel="noopener">Confidentialité</a></p></div>
      <div class="row" style="margin-top:12px"><span class="spacer"></span><button id="cr-ok" type="button" class="primary">Fermer</button></div>`,
     (root) => (root.querySelector<HTMLButtonElement>('#cr-ok')!.onclick = closeModal),
   );
@@ -3083,12 +3084,12 @@ function openCredits() {
 function openPrivacy() {
   openModal(
     `<h2 class="mh">Confidentialité</h2>
-     <div class="tuto"><p><b>Sans pub, sans pistage.</b> Urbasim ne contient aucune publicité, aucun traceur, aucun outil de statistiques.</p>
+     <div class="tuto"><p><b>Aucune publicité, aucun pistage.</b> Urbasim ne contient ni publicité, ni traceur, ni outil de statistiques.</p>
      <p>Vos parties, votre société et les cartes préparées sont enregistrées <b>dans ce navigateur</b> (stockage local) : elles ne quittent pas votre appareil, et les effacer revient à vider les données du site.</p>
      <p>Pour fonctionner, le jeu interroge des services publics, qui voient l’adresse IP de votre appareil comme pour toute page web :</p>
      <ul><li>Fond de carte : OpenStreetMap (tile.openstreetmap.org)</li><li>Parcelles, bâtiments, équipements, zonage : IGN (apicarto.ign.fr, data.geopf.fr)</li><li>Recherche d’une commune : geo.api.gouv.fr</li><li>Prix des ventes : data.gouv.fr (DVF) et Cerema</li></ul>
-     <p>La police est hébergée avec le jeu. Une question : <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></p>
-     <p class="muted">© 2026 Paname Dev · Pensé par Paname Dev et codé par Claude</p></div>
+     <p>La police est hébergée avec le jeu. <a href="confidentialite.html" target="_blank" rel="noopener">Page de confidentialité complète</a> · une question : <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></p>
+     <p class="muted">© 2026 · Codé par Claude, pensé par Paname Dev</p></div>
      <div class="row" style="margin-top:12px"><span class="spacer"></span><button id="pv-ok" type="button" class="primary">Fermer</button></div>`,
     (root) => (root.querySelector<HTMLButtonElement>('#pv-ok')!.onclick = closeModal),
   );

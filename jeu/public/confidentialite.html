@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="author" content="Paname Dev">
+<title>Urbasim · Confidentialité</title>
+<style>
+  :root{--page:#f6f3ee;--card:#fff;--text:#2b2623;--muted:#776c63;--line:#e6dfd6;--accent:#3f80ca}
+  @media (prefers-color-scheme:dark){:root{--page:#16141a;--card:#211e27;--text:#f3ede6;--muted:#a59fae;--line:#35303d;--accent:#6ea2e0}}
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--page);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-size:2rem;letter-spacing:-.02em;line-height:1.15}
+  h2{font-size:1.15rem;margin:34px 0 8px}
+  p,li{max-width:68ch}
+  ul{padding-left:1.2rem;margin-top:6px}
+  .lead{color:var(--muted);margin-top:8px}
+  .sum{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:16px 18px;margin-top:22px}
+  .sum b{display:block;margin-bottom:4px}
+  a{color:var(--accent)}
+  footer{margin-top:48px;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Confidentialité d’Urbasim</h1>
+<p class="lead">Dernière mise à jour : 22 décembre 2026</p>
+
+<div class="sum"><b>En résumé</b>
+Urbasim ne contient aucune publicité et ne te pistera pas : pas de traceur, pas d’outil de statistiques. Tes parties restent dans ton navigateur. Pour afficher la carte et les données, le jeu interroge quelques services publics, nommés plus bas.</div>
+
+<h2>Éditeur</h2>
+<p>Paname Dev. Contact : <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></p>
+
+<h2>Ce qui est stocké, et où</h2>
+<ul>
+  <li>Tes parties, ta société, tes réglages et les cartes que tu prépares sont enregistrés <b>dans ton navigateur</b> (stockage local et cache du navigateur). Ils ne sont envoyés à aucun serveur d’Urbasim.</li>
+  <li>Les effacer revient à vider les données du site dans ton navigateur ; l’application installée peut aussi être désinstallée.</li>
+  <li>Urbasim n’a ni compte, ni base de données, ni formulaire.</li>
+</ul>
+
+<h2>Services utilisés</h2>
+<p>Ces services reçoivent l’adresse IP de ton appareil et la zone demandée, comme pour toute page web. Rien d’autre n’est envoyé.</p>
+<ul>
+  <li><b>Hébergement</b> : GitHub Pages (<code>urbasim.panamedev.fr</code>)</li>
+  <li><b>Fond de carte</b> : OpenStreetMap (<code>tile.openstreetmap.org</code>)</li>
+  <li><b>Parcelles, bâtiments, équipements et zonage</b> : IGN, API Carto et Géoplateforme (<code>apicarto.ign.fr</code>, <code>data.geopf.fr</code>)</li>
+  <li><b>Recherche d’une commune</b> : <code>geo.api.gouv.fr</code></li>
+  <li><b>Prix des ventes (DVF)</b> : <code>files.data.gouv.fr</code> et Cerema (<code>apidf-preprod.cerema.fr</code>)</li>
+</ul>
+<p>La police et les bibliothèques du jeu sont hébergées avec lui : aucune autre requête vers un tiers n’est faite pour afficher l’application.</p>
+
+<footer>© 2026 · Codé par Claude, pensé par Paname Dev · <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></footer>
+</main>
+</body>
+</html>
